@@ -34,6 +34,29 @@ put before your own eyes. Your eyes serve State.
 
 ![Photo does not match. Interrogation is advised.](docs/screenshots/desk-photo-does-not-match.png)
 
+## Verdicts
+
+Verdict is at top of left panel, in colour Ministry has chosen for it.
+
+**Green. No discrepancy.** Papers are in order. Ministry thanks you. Faces and papers not yet
+given remain your responsibility.
+
+![No discrepancy. Papers are in order.](docs/screenshots/desk-no-discrepancy.png)
+
+**Red. Grounds to deny.** Values that disagree are marked in red in cross-check, side by side.
+Wanted criminal is also red: detain, no stamp.
+
+![ID number mismatch. Reason for denial.](docs/screenshots/desk-grounds-to-deny.png)
+
+**Amber. Interrogate, or possible discrepancy.** Something entrant must answer for, or
+something only your eyes can settle.
+
+**Green card. Explained.** Discrepancy that entrant corrected or later paper accounts for.
+Here entrant first said 1 month; when questioned, 2 days, as permit says. Correction is noted.
+Stated purpose still differs, and stays red.
+
+![Stay corrected under questioning. Purpose still differs.](docs/screenshots/desk-explained.png)
+
 ## Requisition
 
 Ministry asks nothing of you. No account. No registration. No name. Tool makes no network
