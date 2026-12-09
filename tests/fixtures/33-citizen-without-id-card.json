@@ -1,0 +1,198 @@
+{
+ "source": "A recorded entrant with one thing changed by hand: the ID card taken off the desk.",
+ "expect": [
+  "CONFISCATE",
+  "MISSING-IdCard"
+ ],
+ "status": "day",
+ "screen": "DayScreen",
+ "day": {
+  "id": 29,
+  "date": 2445324.5,
+  "endless": false,
+  "rules": [
+   "RuleNeedPassport",
+   "RuleNeedCurrentDocs",
+   "RuleNeedIdCard",
+   "RuleNeedWorkPermit",
+   "RuleNoContraband",
+   "RuleNeedDiplomaticAuth",
+   "RuleNeedAsylumGrant",
+   "RuleNeedVaccineCert",
+   "RuleNeedAccessPermit"
+  ],
+  "travelerIds": [
+   "SECRET_POLICE_FINAL",
+   "GENERIC",
+   "JORJI_PASSPORTS",
+   "GENERIC",
+   "GENERIC",
+   "GENERIC_OBRISTAN",
+   "GENERIC",
+   "KID_KILLER0",
+   "GENERIC",
+   "GENERIC"
+  ],
+  "numMade": 5,
+  "numProcessed": 1,
+  "citations": 3,
+  "detains": 0,
+  "attack": "NONE",
+  "confiscation": "Native"
+ },
+ "traveler": {
+  "first": "Criston",
+  "last": "Rogelinov",
+  "specId": "GENERIC",
+  "special": "",
+  "nationality": "Arstotzka",
+  "male": true,
+  "criminalIndex": -1
+ },
+ "papers": [
+  "Passport",
+  "VaccineCert"
+ ],
+ "transcript": [],
+ "facts": {
+  "Booth/Clock": {
+   "text": "VALID"
+  },
+  "Booth/Counter": {
+   "text": "VALID"
+  },
+  "Booth/Criminal0": {
+   "text": "0"
+  },
+  "Booth/Criminal1": {
+   "text": "1"
+  },
+  "Booth/Criminal2": {
+   "text": "2"
+  },
+  "Booth/Face": {
+   "text": "VALID"
+  },
+  "Booth/Height": {
+   "text": "159cm"
+  },
+  "Booth/Weight": {
+   "text": "62kg"
+  },
+  "Bulletin/Criminal0": {
+   "text": "0"
+  },
+  "Bulletin/Criminal1": {
+   "text": "1"
+  },
+  "Bulletin/Criminal2": {
+   "text": "2"
+  },
+  "Bulletin/NowDate": {
+   "text": "12.21.1982",
+   "date": 2445324.5
+  },
+  "IdCard": {
+   "text": ""
+  },
+  "IdCard/BirthDate": {
+   "text": "12.21.1946",
+   "date": 2432175.780836
+  },
+  "IdCard/District": {
+   "text": "Burnton",
+   "shown": "BURNTON  DISTRICT"
+  },
+  "IdCard/Exists": {
+   "text": "YES"
+  },
+  "IdCard/Face": {
+   "text": "VALID"
+  },
+  "IdCard/Height": {
+   "text": "159cm"
+  },
+  "IdCard/Name": {
+   "text": "ROGELINOV,\nCRISTON",
+   "first": "Criston",
+   "last": "Rogelinov"
+  },
+  "IdCard/Visible": {
+   "text": "YES"
+  },
+  "IdCard/Weight": {
+   "text": "62kg"
+  },
+  "Passport": {
+   "text": ""
+  },
+  "Passport/BirthDate": {
+   "text": "12.21.1946",
+   "date": 2432175.780836
+  },
+  "Passport/Exists": {
+   "text": "YES"
+  },
+  "Passport/ExpirationDate": {
+   "text": "02.20.1984",
+   "date": 2445750.5967199067
+  },
+  "Passport/Face": {
+   "text": "VALID"
+  },
+  "Passport/Gender": {
+   "text": "M"
+  },
+  "Passport/IdNumber": {
+   "text": "WETT4-MQVAF"
+  },
+  "Passport/IssuingCity": {
+   "text": "Paradizna"
+  },
+  "Passport/Name": {
+   "text": "Rogelinov, Criston",
+   "first": "Criston",
+   "last": "Rogelinov"
+  },
+  "Passport/Visible": {
+   "text": "YES"
+  },
+  "Speech/Duration": {
+   "text": "0",
+   "shown": "FOREVER"
+  },
+  "Speech/Name": {
+   "text": "Criston Rogelinov",
+   "first": "Criston",
+   "last": "Rogelinov"
+  },
+  "Speech/Purpose": {
+   "text": "native",
+   "shown": "NATIVE"
+  },
+  "VaccineCert": {
+   "text": ""
+  },
+  "VaccineCert/Exists": {
+   "text": "YES"
+  },
+  "VaccineCert/IdNumber": {
+   "text": "WETT4-MQVAF"
+  },
+  "VaccineCert/Name": {
+   "text": "CRISTON ROGELINOV",
+   "first": "Criston",
+   "last": "Rogelinov"
+  },
+  "VaccineCert/VaccineDates": {
+   "text": "09.17.82\n09.18.82"
+  },
+  "VaccineCert/VaccineDrugs": {
+   "text": "COWPOX\nPOLIO"
+  },
+  "VaccineCert/Visible": {
+   "text": "YES"
+  }
+ },
+ "story": {}
+}

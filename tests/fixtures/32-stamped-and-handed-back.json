@@ -1,0 +1,218 @@
+{
+ "source": "A recorded entrant with one thing changed by hand: every paper handed back after stamping, as the desk remembers them.",
+ "expect": [
+  "EXPIRED"
+ ],
+ "status": "day",
+ "screen": "DayScreen",
+ "day": {
+  "id": 29,
+  "date": 2445324.5,
+  "endless": false,
+  "rules": [
+   "RuleNeedPassport",
+   "RuleNeedCurrentDocs",
+   "RuleNeedIdCard",
+   "RuleNeedWorkPermit",
+   "RuleNoContraband",
+   "RuleNeedDiplomaticAuth",
+   "RuleNeedAsylumGrant",
+   "RuleNeedVaccineCert",
+   "RuleNeedAccessPermit"
+  ],
+  "travelerIds": [
+   "SECRET_POLICE_FINAL",
+   "GENERIC",
+   "JORJI_PASSPORTS",
+   "GENERIC",
+   "GENERIC",
+   "GENERIC_OBRISTAN",
+   "GENERIC",
+   "KID_KILLER0",
+   "GENERIC",
+   "GENERIC"
+  ],
+  "numMade": 6,
+  "numProcessed": 1,
+  "citations": 4,
+  "detains": 0,
+  "attack": "NONE",
+  "confiscation": "Native"
+ },
+ "traveler": {
+  "first": "Hahkobo",
+  "last": "Hwinskivak",
+  "specId": "GENERIC_OBRISTAN",
+  "special": "",
+  "nationality": "Obristan",
+  "male": false,
+  "criminalIndex": -1
+ },
+ "papers": [],
+ "seen": [
+  "AccessPermit",
+  "Passport",
+  "VaccineCert"
+ ],
+ "transcript": [
+  "Speech/Purpose",
+  "Speech/Duration"
+ ],
+ "facts": {
+  "AccessPermit": {
+   "text": ""
+  },
+  "AccessPermit/Description": {
+   "text": "STRAIGHT HAIR"
+  },
+  "AccessPermit/Duration": {
+   "text": "0.5",
+   "shown": "14 DAYS"
+  },
+  "AccessPermit/Emblem/MinistryOfAdmission": {
+   "text": "VALID"
+  },
+  "AccessPermit/Exists": {
+   "text": "YES"
+  },
+  "AccessPermit/ExpirationDate": {
+   "text": "01.01.1983",
+   "date": 2445335.5003479156
+  },
+  "AccessPermit/Height": {
+   "text": "173cm"
+  },
+  "AccessPermit/IdNumber": {
+   "text": "WFVP2-CBJ74"
+  },
+  "AccessPermit/Name": {
+   "text": "HAHKOBO HWINSKIVAK",
+   "first": "Hahkobo",
+   "last": "Hwinskivak"
+  },
+  "AccessPermit/Nation": {
+   "text": "OBRISTAN"
+  },
+  "AccessPermit/Purpose": {
+   "text": "visit",
+   "shown": "VISIT"
+  },
+  "AccessPermit/Visible": {
+   "text": "YES"
+  },
+  "AccessPermit/Weight": {
+   "text": "53kg"
+  },
+  "Booth/Clock": {
+   "text": "VALID"
+  },
+  "Booth/Counter": {
+   "text": "VALID"
+  },
+  "Booth/Criminal0": {
+   "text": "0"
+  },
+  "Booth/Criminal1": {
+   "text": "1"
+  },
+  "Booth/Criminal2": {
+   "text": "2"
+  },
+  "Booth/Face": {
+   "text": "VALID"
+  },
+  "Booth/Height": {
+   "text": "173cm"
+  },
+  "Booth/Weight": {
+   "text": "53kg"
+  },
+  "Bulletin/Criminal0": {
+   "text": "0"
+  },
+  "Bulletin/Criminal1": {
+   "text": "1"
+  },
+  "Bulletin/Criminal2": {
+   "text": "2"
+  },
+  "Bulletin/NowDate": {
+   "text": "12.21.1982",
+   "date": 2445324.5
+  },
+  "Passport": {
+   "text": ""
+  },
+  "Passport/BirthDate": {
+   "text": "06.21.1949",
+   "date": 2433088.8863335
+  },
+  "Passport/Exists": {
+   "text": "YES"
+  },
+  "Passport/ExpirationDate": {
+   "text": "12.03.1982",
+   "date": 2445307.0575110773
+  },
+  "Passport/Face": {
+   "text": "VALID"
+  },
+  "Passport/Gender": {
+   "text": "F"
+  },
+  "Passport/IdNumber": {
+   "text": "WFVP2-CBJ74"
+  },
+  "Passport/IssuingCity": {
+   "text": "Mergerous"
+  },
+  "Passport/Name": {
+   "text": "Hwinskivak, Hahkobo",
+   "first": "Hahkobo",
+   "last": "Hwinskivak"
+  },
+  "Passport/Visible": {
+   "text": "YES"
+  },
+  "Speech/Duration": {
+   "text": "0.5",
+   "shown": "14 DAYS"
+  },
+  "Speech/Name": {
+   "text": "Hahkobo Hwinskivak",
+   "first": "Hahkobo",
+   "last": "Hwinskivak"
+  },
+  "Speech/Purpose": {
+   "text": "visit",
+   "shown": "VISIT"
+  },
+  "VaccineCert": {
+   "text": ""
+  },
+  "VaccineCert/Exists": {
+   "text": "YES"
+  },
+  "VaccineCert/IdNumber": {
+   "text": "WFVP2-CBJ74"
+  },
+  "VaccineCert/Name": {
+   "text": "HAHKOBO HWINSKIVAK",
+   "first": "Hahkobo",
+   "last": "Hwinskivak"
+  },
+  "VaccineCert/VaccineDates": {
+   "text": "08.17.81\n08.18.81"
+  },
+  "VaccineCert/VaccineDrugs": {
+   "text": "POLIO\nTETANUS"
+  },
+  "VaccineCert/Visible": {
+   "text": "YES"
+  },
+  "Passport/Approval": {
+   "text": "DENIED"
+  }
+ },
+ "story": {}
+}

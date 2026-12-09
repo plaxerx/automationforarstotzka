@@ -1,0 +1,8 @@
+bin/
+obj/
+*.log
+*.pdb
+.claude/settings.local.json
+# Built by app/tools/build.ps1; shipped as a release asset instead.
+AutoPapersPlease.exe
+*.zip

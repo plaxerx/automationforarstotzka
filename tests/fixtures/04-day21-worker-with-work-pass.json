@@ -1,0 +1,224 @@
+{
+ "source": "Recorded from the running game (v1.4.11), then trimmed to the entrant's papers, the booth readings and what was said.",
+ "expect": [],
+ "expectScript": "Wants the red stamp",
+ "status": "day",
+ "screen": "DayScreen",
+ "day": {
+  "id": 21,
+  "date": 2445316.5,
+  "endless": false,
+  "rules": [
+   "RuleNeedPassport",
+   "RuleNeedCurrentDocs",
+   "RuleNeedIdCard",
+   "RuleNeedEntryPermit",
+   "RuleNeedWorkPermit",
+   "RuleNoContraband",
+   "RuleNeedDiplomaticAuth",
+   "RuleNeedIdSupplement",
+   "RuleNeedAsylumGrant"
+  ],
+  "travelerIds": [
+   "NON_ASYLUM",
+   "WHISTLEBLOWER",
+   "GENERIC",
+   "RED_STAMP",
+   "GENERIC",
+   "WATCH_GIVER0",
+   "GENERIC",
+   "RUNNER_DISTRACTION"
+  ],
+  "numMade": 4,
+  "numProcessed": 0,
+  "citations": 3,
+  "detains": 0,
+  "attack": "BIKE",
+  "confiscation": ""
+ },
+ "traveler": {
+  "first": "Nicholas",
+  "last": "Doelger",
+  "specId": "RED_STAMP",
+  "special": "",
+  "nationality": "UnitedFed",
+  "male": true,
+  "criminalIndex": -1
+ },
+ "papers": [
+  "EntryPermit",
+  "IdSupplement",
+  "Passport",
+  "WorkPermit"
+ ],
+ "transcript": [],
+ "facts": {
+  "Booth/Clock": {
+   "text": "VALID"
+  },
+  "Booth/Counter": {
+   "text": "VALID"
+  },
+  "Booth/Criminal0": {
+   "text": "0"
+  },
+  "Booth/Criminal1": {
+   "text": "1"
+  },
+  "Booth/Criminal2": {
+   "text": "2"
+  },
+  "Booth/Face": {
+   "text": "VALID"
+  },
+  "Booth/Height": {
+   "text": "181cm"
+  },
+  "Booth/Weight": {
+   "text": "86kg"
+  },
+  "Bulletin/Criminal0": {
+   "text": "0"
+  },
+  "Bulletin/Criminal1": {
+   "text": "1"
+  },
+  "Bulletin/Criminal2": {
+   "text": "2"
+  },
+  "Bulletin/NowDate": {
+   "text": "12.13.1982",
+   "date": 2445316.5
+  },
+  "EntryPermit": {
+   "text": ""
+  },
+  "EntryPermit/Duration": {
+   "text": "12",
+   "shown": "1 YEAR"
+  },
+  "EntryPermit/Emblem/MinistryOfAdmission": {
+   "text": "VALID"
+  },
+  "EntryPermit/Exists": {
+   "text": "YES"
+  },
+  "EntryPermit/ExpirationDate": {
+   "text": "01.02.1983",
+   "date": 2445337.4867478865
+  },
+  "EntryPermit/IdNumber": {
+   "text": "TUH0D-9QV21"
+  },
+  "EntryPermit/Name": {
+   "text": "NICHOLAS DOELGER",
+   "first": "Nicholas",
+   "last": "Doelger"
+  },
+  "EntryPermit/Purpose": {
+   "text": "work",
+   "shown": "WORK"
+  },
+  "EntryPermit/Visible": {
+   "text": "YES"
+  },
+  "IdSupplement": {
+   "text": ""
+  },
+  "IdSupplement/Description": {
+   "text": "SHORT CURLY HAIR"
+  },
+  "IdSupplement/Exists": {
+   "text": "YES"
+  },
+  "IdSupplement/ExpirationDate": {
+   "text": "12.25.1982",
+   "date": 2445329.2624265584
+  },
+  "IdSupplement/Height": {
+   "text": "181cm"
+  },
+  "IdSupplement/Thumbprint": {
+   "text": "28693"
+  },
+  "IdSupplement/Visible": {
+   "text": "YES"
+  },
+  "IdSupplement/Weight": {
+   "text": "86kg"
+  },
+  "Passport": {
+   "text": ""
+  },
+  "Passport/BirthDate": {
+   "text": "12.13.1945",
+   "date": 2431802.538637
+  },
+  "Passport/Exists": {
+   "text": "YES"
+  },
+  "Passport/ExpirationDate": {
+   "text": "07.16.1984",
+   "date": 2445898.481250737
+  },
+  "Passport/Face": {
+   "text": "VALID"
+  },
+  "Passport/Gender": {
+   "text": "M"
+  },
+  "Passport/IdNumber": {
+   "text": "TUH0D-9QV21"
+  },
+  "Passport/IssuingCity": {
+   "text": "Korista City"
+  },
+  "Passport/Name": {
+   "text": "Doelger, Nicholas",
+   "first": "Nicholas",
+   "last": "Doelger"
+  },
+  "Passport/Visible": {
+   "text": "YES"
+  },
+  "Speech/Duration": {
+   "text": "12",
+   "shown": "1 YEAR"
+  },
+  "Speech/Name": {
+   "text": "Nicholas Doelger",
+   "first": "Nicholas",
+   "last": "Doelger"
+  },
+  "Speech/Purpose": {
+   "text": "work",
+   "shown": "WORK"
+  },
+  "WorkPermit": {
+   "text": ""
+  },
+  "WorkPermit/Emblem/MinistryOfLabor": {
+   "text": "VALID"
+  },
+  "WorkPermit/Exists": {
+   "text": "YES"
+  },
+  "WorkPermit/Job": {
+   "text": "manufacturing",
+   "shown": "MANUFACTURING"
+  },
+  "WorkPermit/Name": {
+   "text": "NICHOLAS DOELGER",
+   "first": "Nicholas",
+   "last": "Doelger"
+  },
+  "WorkPermit/Visible": {
+   "text": "YES"
+  },
+  "WorkPermit/WorkEndDate": {
+   "text": "01.01.1984",
+   "date": 2445700.5
+  }
+ },
+ "story": {}
+}

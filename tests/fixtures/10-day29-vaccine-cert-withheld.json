@@ -1,0 +1,214 @@
+{
+ "source": "Recorded from the running game (v1.4.11), then trimmed to the entrant's papers, the booth readings and what was said.",
+ "note": "She keeps the certificate back until asked (Visible NO). Its ID number is wrong too, but that cannot be known before it is handed over.",
+ "expect": [
+  "MISSING-VaccineCert"
+ ],
+ "status": "day",
+ "screen": "DayScreen",
+ "day": {
+  "id": 29,
+  "date": 2445324.5,
+  "endless": false,
+  "rules": [
+   "RuleNeedPassport",
+   "RuleNeedCurrentDocs",
+   "RuleNeedIdCard",
+   "RuleNeedWorkPermit",
+   "RuleNoContraband",
+   "RuleNeedDiplomaticAuth",
+   "RuleNeedAsylumGrant",
+   "RuleNeedVaccineCert",
+   "RuleNeedAccessPermit"
+  ],
+  "travelerIds": [
+   "SECRET_POLICE_FINAL",
+   "GENERIC",
+   "JORJI_PASSPORTS",
+   "GENERIC",
+   "GENERIC",
+   "GENERIC_OBRISTAN",
+   "GENERIC",
+   "KID_KILLER0",
+   "GENERIC",
+   "GENERIC"
+  ],
+  "numMade": 7,
+  "numProcessed": 1,
+  "citations": 5,
+  "detains": 0,
+  "attack": "NONE",
+  "confiscation": "Native"
+ },
+ "traveler": {
+  "first": "Elisia",
+  "last": "Lindberg",
+  "specId": "GENERIC",
+  "special": "",
+  "nationality": "Republia",
+  "male": false,
+  "criminalIndex": -1
+ },
+ "papers": [
+  "AccessPermit",
+  "Passport"
+ ],
+ "transcript": [
+  "Speech/Purpose",
+  "Speech/Duration"
+ ],
+ "facts": {
+  "AccessPermit": {
+   "text": ""
+  },
+  "AccessPermit/Description": {
+   "text": "LONG HAIR"
+  },
+  "AccessPermit/Duration": {
+   "text": "1",
+   "shown": "1 MONTH"
+  },
+  "AccessPermit/Emblem/MinistryOfAdmission": {
+   "text": "VALID"
+  },
+  "AccessPermit/Exists": {
+   "text": "YES"
+  },
+  "AccessPermit/ExpirationDate": {
+   "text": "01.06.1983",
+   "date": 2445340.5311703575
+  },
+  "AccessPermit/Height": {
+   "text": "172cm"
+  },
+  "AccessPermit/IdNumber": {
+   "text": "BTMBT-DS5X2"
+  },
+  "AccessPermit/Name": {
+   "text": "ELISIA LINDBERG",
+   "first": "Elisia",
+   "last": "Lindberg"
+  },
+  "AccessPermit/Nation": {
+   "text": "REPUBLIA"
+  },
+  "AccessPermit/Purpose": {
+   "text": "visit",
+   "shown": "VISIT"
+  },
+  "AccessPermit/Visible": {
+   "text": "YES"
+  },
+  "AccessPermit/Weight": {
+   "text": "50kg"
+  },
+  "Booth/Clock": {
+   "text": "VALID"
+  },
+  "Booth/Counter": {
+   "text": "VALID"
+  },
+  "Booth/Criminal0": {
+   "text": "0"
+  },
+  "Booth/Criminal1": {
+   "text": "1"
+  },
+  "Booth/Criminal2": {
+   "text": "2"
+  },
+  "Booth/Face": {
+   "text": "VALID"
+  },
+  "Booth/Height": {
+   "text": "172cm"
+  },
+  "Booth/Weight": {
+   "text": "50kg"
+  },
+  "Bulletin/Criminal0": {
+   "text": "0"
+  },
+  "Bulletin/Criminal1": {
+   "text": "1"
+  },
+  "Bulletin/Criminal2": {
+   "text": "2"
+  },
+  "Bulletin/NowDate": {
+   "text": "12.21.1982",
+   "date": 2445324.5
+  },
+  "Passport": {
+   "text": ""
+  },
+  "Passport/BirthDate": {
+   "text": "07.28.1937",
+   "date": 2428742.5041654
+  },
+  "Passport/Exists": {
+   "text": "YES"
+  },
+  "Passport/ExpirationDate": {
+   "text": "10.20.1984",
+   "date": 2445993.955717089
+  },
+  "Passport/Face": {
+   "text": "VALID"
+  },
+  "Passport/Gender": {
+   "text": "F"
+  },
+  "Passport/IdNumber": {
+   "text": "BTMBT-DS5X2"
+  },
+  "Passport/IssuingCity": {
+   "text": "Bostan"
+  },
+  "Passport/Name": {
+   "text": "Lindberg, Elisia",
+   "first": "Elisia",
+   "last": "Lindberg"
+  },
+  "Passport/Visible": {
+   "text": "YES"
+  },
+  "Speech/Duration": {
+   "text": "1",
+   "shown": "1 MONTH"
+  },
+  "Speech/Name": {
+   "text": "Elisia Lindberg",
+   "first": "Elisia",
+   "last": "Lindberg"
+  },
+  "Speech/Purpose": {
+   "text": "visit",
+   "shown": "VISIT"
+  },
+  "VaccineCert": {
+   "text": ""
+  },
+  "VaccineCert/Exists": {
+   "text": "YES"
+  },
+  "VaccineCert/IdNumber": {
+   "text": "B0MBT-DS5X2"
+  },
+  "VaccineCert/Name": {
+   "text": "ELISIA LINDBERG",
+   "first": "Elisia",
+   "last": "Lindberg"
+  },
+  "VaccineCert/VaccineDates": {
+   "text": "01.31.82\n02.01.82\n02.03.82"
+  },
+  "VaccineCert/VaccineDrugs": {
+   "text": "POLIO\nYEL.FEV.\nCHOLERA"
+  },
+  "VaccineCert/Visible": {
+   "text": "NO"
+  }
+ },
+ "story": {}
+}

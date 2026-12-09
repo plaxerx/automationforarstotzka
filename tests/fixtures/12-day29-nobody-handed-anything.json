@@ -1,0 +1,95 @@
+{
+ "source": "Recorded from the running game (v1.4.11), then trimmed to the entrant's papers, the booth readings and what was said.",
+ "expect": [],
+ "expectScript": "M. Vonel",
+ "status": "day",
+ "screen": "DayScreen",
+ "day": {
+  "id": 29,
+  "date": 2445324.5,
+  "endless": false,
+  "rules": [],
+  "travelerIds": [
+   "SECRET_POLICE_FINAL",
+   "GENERIC",
+   "JORJI_PASSPORTS",
+   "GENERIC",
+   "GENERIC",
+   "GENERIC_OBRISTAN",
+   "GENERIC",
+   "KID_KILLER0",
+   "GENERIC",
+   "GENERIC"
+  ],
+  "numMade": 1,
+  "numProcessed": 0,
+  "citations": 0,
+  "detains": 0,
+  "attack": "NONE",
+  "confiscation": "Native"
+ },
+ "traveler": {
+  "first": "Niko",
+  "last": "Lampela",
+  "specId": "SECRET_POLICE_FINAL",
+  "special": "police",
+  "nationality": "Republia",
+  "male": true,
+  "criminalIndex": -1
+ },
+ "papers": [],
+ "transcript": [],
+ "facts": {
+  "Booth/Clock": {
+   "text": "VALID"
+  },
+  "Booth/Counter": {
+   "text": "VALID"
+  },
+  "Booth/Criminal0": {
+   "text": "0"
+  },
+  "Booth/Criminal1": {
+   "text": "1"
+  },
+  "Booth/Criminal2": {
+   "text": "2"
+  },
+  "Booth/Face": {
+   "text": "VALID"
+  },
+  "Booth/Height": {
+   "text": "137cm"
+  },
+  "Booth/Weight": {
+   "text": "58kg"
+  },
+  "Bulletin/Criminal0": {
+   "text": "0"
+  },
+  "Bulletin/Criminal1": {
+   "text": "1"
+  },
+  "Bulletin/Criminal2": {
+   "text": "2"
+  },
+  "Bulletin/NowDate": {
+   "text": "12.21.1982",
+   "date": 2445324.5
+  },
+  "Speech/Duration": {
+   "text": "0.07",
+   "shown": "2 DAYS"
+  },
+  "Speech/Name": {
+   "text": "Niko Lampela",
+   "first": "Niko",
+   "last": "Lampela"
+  },
+  "Speech/Purpose": {
+   "text": "transit",
+   "shown": "TRANSIT"
+  }
+ },
+ "story": {}
+}

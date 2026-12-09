@@ -1,0 +1,216 @@
+{
+ "source": "Recorded from the running game (v1.4.11) in Endless, trimmed to the entrant's papers and the bulletin's line about the reason stamp; the stamp on the passport was set by hand.",
+ "expect": [],
+ "status": "day",
+ "screen": "DayScreen",
+ "day": {
+  "id": 4,
+  "date": 2445338.5,
+  "endless": true,
+  "rules": [
+   "RuleNeedPassport",
+   "RuleNeedCurrentDocs",
+   "RuleNoContraband",
+   "RuleNeedIdCard",
+   "RuleNeedWorkPermit",
+   "RuleNeedDiplomaticAuth",
+   "RuleNeedAsylumGrant",
+   "RuleNeedVaccineCert",
+   "RuleNeedAccessPermit"
+  ],
+  "travelerIds": [
+   "GENERIC"
+  ],
+  "numMade": 6,
+  "numProcessed": 5,
+  "citations": 0,
+  "detains": 1,
+  "attack": "NONE",
+  "confiscation": ""
+ },
+ "traveler": {
+  "first": "Anya",
+  "last": "Peresipkina",
+  "specId": "GENERIC",
+  "special": "",
+  "nationality": "Obristan",
+  "male": false,
+  "looksMale": false,
+  "criminalIndex": -1
+ },
+ "papers": [
+  "AccessPermit",
+  "Passport",
+  "VaccineCert"
+ ],
+ "transcript": [
+  "",
+  "Speech/Purpose",
+  "",
+  "Speech/Duration",
+  "",
+  ""
+ ],
+ "story": {
+  "Game/Stat/NumApproved": "1",
+  "Game/StayingPapers": "",
+  "Game/NumDetains": "1",
+  "Game/Stat/NumDenied": "3",
+  "Game/Stat/PlayTime": "313",
+  "Game/Stat/NumProcessed": "5",
+  "Game/Upgrades": "INSPECT_HOTKEY;STAMPBAR_HOTKEY;RULEBOOK_TABS;INSPECT_DOUBLECLICK",
+  "Game/Device": "desktop",
+  "Game/Stat/NumDetained": "1",
+  "Game/Stat/NumStamps": "7"
+ },
+ "facts": {
+  "AccessPermit": {
+   "text": ""
+  },
+  "AccessPermit/Description": {
+   "text": "SLIM FIGURE"
+  },
+  "AccessPermit/Duration": {
+   "text": "1",
+   "shown": "1 MONTH"
+  },
+  "AccessPermit/Emblem/MinistryOfAdmission": {
+   "text": "VALID"
+  },
+  "AccessPermit/Exists": {
+   "text": "YES"
+  },
+  "AccessPermit/ExpirationDate": {
+   "text": "01.09.1983",
+   "date": 2445343.755020638
+  },
+  "AccessPermit/Height": {
+   "text": "170cm"
+  },
+  "AccessPermit/IdNumber": {
+   "text": "HL50C-FXWUN"
+  },
+  "AccessPermit/Name": {
+   "text": "ANYA PERESIPKINA",
+   "first": "Anya",
+   "last": "Peresipkina"
+  },
+  "AccessPermit/Nation": {
+   "text": "OBRISTAN"
+  },
+  "AccessPermit/Purpose": {
+   "text": "visit",
+   "shown": "VISIT"
+  },
+  "AccessPermit/Visible": {
+   "text": "YES"
+  },
+  "AccessPermit/Weight": {
+   "text": "72kg"
+  },
+  "Booth/Clock": {
+   "text": "VALID"
+  },
+  "Booth/Counter": {
+   "text": "VALID"
+  },
+  "Booth/Criminal0": {
+   "text": "0"
+  },
+  "Booth/Criminal1": {
+   "text": "1"
+  },
+  "Booth/Criminal2": {
+   "text": "2"
+  },
+  "Booth/Face": {
+   "text": "VALID"
+  },
+  "Booth/Height": {
+   "text": "170cm"
+  },
+  "Booth/Weight": {
+   "text": "72kg"
+  },
+  "Passport": {
+   "text": ""
+  },
+  "Passport/BirthDate": {
+   "text": "04.23.1947",
+   "date": 2432299.3534957
+  },
+  "Passport/Exists": {
+   "text": "YES"
+  },
+  "Passport/ExpirationDate": {
+   "text": "06.19.1984",
+   "date": 2445870.934934551
+  },
+  "Passport/Face": {
+   "text": "VALID"
+  },
+  "Passport/Gender": {
+   "text": "F"
+  },
+  "Passport/IdNumber": {
+   "text": "HL50C-FXWUN"
+  },
+  "Passport/IssuingCity": {
+   "text": "Mergerous"
+  },
+  "Passport/Name": {
+   "text": "Peresipkina, Anya",
+   "first": "Anya",
+   "last": "Peresipkina"
+  },
+  "Passport/Visible": {
+   "text": "YES"
+  },
+  "Speech/Duration": {
+   "text": "1",
+   "shown": "1 MONTH"
+  },
+  "Speech/Name": {
+   "text": "Anya Peresipkina",
+   "first": "Anya",
+   "last": "Peresipkina"
+  },
+  "Speech/Purpose": {
+   "text": "visit",
+   "shown": "VISIT"
+  },
+  "VaccineCert": {
+   "text": ""
+  },
+  "VaccineCert/Exists": {
+   "text": "YES"
+  },
+  "VaccineCert/IdNumber": {
+   "text": "HL50C-FXWUN"
+  },
+  "VaccineCert/Name": {
+   "text": "ANYA PERESIPKINA",
+   "first": "Anya",
+   "last": "Peresipkina"
+  },
+  "VaccineCert/VaccineDates": {
+   "text": "12.27.81\n12.28.81\n12.29.81"
+  },
+  "VaccineCert/VaccineDrugs": {
+   "text": "POLIO\nCHOLERA\nTETANUS"
+  },
+  "VaccineCert/Visible": {
+   "text": "YES"
+  },
+  "Bulletin/NowDate": {
+   "text": "01.04.1983",
+   "date": 2445338.5
+  },
+  "Bulletin/Notice0": {
+   "text": "ENDLESS\n\nREASON FOR DENIAL stamp is required when denying entry."
+  },
+  "Passport/Approval": {
+   "text": "DENIEDREASONED"
+  }
+ }
+}

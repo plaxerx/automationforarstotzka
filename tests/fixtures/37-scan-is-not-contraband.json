@@ -1,0 +1,234 @@
+{
+ "source": "Recorded from the running game (v1.4.11), then trimmed; a body scan with its three empty contraband slots was added by hand, as every scan carries them.",
+ "expect": [],
+ "status": "day",
+ "screen": "DayScreen",
+ "day": {
+  "id": 29,
+  "date": 2445324.5,
+  "endless": false,
+  "rules": [
+   "RuleNeedPassport",
+   "RuleNeedCurrentDocs",
+   "RuleNeedIdCard",
+   "RuleNeedWorkPermit",
+   "RuleNoContraband",
+   "RuleNeedDiplomaticAuth",
+   "RuleNeedAsylumGrant",
+   "RuleNeedVaccineCert",
+   "RuleNeedAccessPermit"
+  ],
+  "travelerIds": [
+   "SECRET_POLICE_FINAL",
+   "GENERIC",
+   "JORJI_PASSPORTS",
+   "GENERIC",
+   "GENERIC",
+   "GENERIC_OBRISTAN",
+   "GENERIC",
+   "KID_KILLER0",
+   "GENERIC",
+   "GENERIC"
+  ],
+  "numMade": 2,
+  "numProcessed": 1,
+  "citations": 0,
+  "detains": 0,
+  "attack": "NONE",
+  "confiscation": "Native"
+ },
+ "traveler": {
+  "first": "Sooho",
+  "last": "Bae",
+  "specId": "GENERIC",
+  "special": "",
+  "nationality": "UnitedFed",
+  "male": true,
+  "criminalIndex": -1
+ },
+ "papers": [
+  "AccessPermit",
+  "Passport",
+  "VaccineCert",
+  "Photo"
+ ],
+ "transcript": [
+  "Speech/Purpose",
+  "Speech/Duration"
+ ],
+ "facts": {
+  "AccessPermit": {
+   "text": ""
+  },
+  "AccessPermit/Description": {
+   "text": "SHORT HAIR"
+  },
+  "AccessPermit/Duration": {
+   "text": "0.5",
+   "shown": "14 DAYS"
+  },
+  "AccessPermit/Emblem/MinistryOfAdmission": {
+   "text": "VALID"
+  },
+  "AccessPermit/Exists": {
+   "text": "YES"
+  },
+  "AccessPermit/ExpirationDate": {
+   "text": "01.15.1983",
+   "date": 2445349.512502428
+  },
+  "AccessPermit/Height": {
+   "text": "172cm"
+  },
+  "AccessPermit/IdNumber": {
+   "text": "MR8ST-XAR9W"
+  },
+  "AccessPermit/Name": {
+   "text": "SOOHO BAE",
+   "first": "Sooho",
+   "last": "Bae"
+  },
+  "AccessPermit/Nation": {
+   "text": "UNITEDFED"
+  },
+  "AccessPermit/Purpose": {
+   "text": "visit",
+   "shown": "VISIT"
+  },
+  "AccessPermit/Visible": {
+   "text": "YES"
+  },
+  "AccessPermit/Weight": {
+   "text": "87kg"
+  },
+  "Booth/Clock": {
+   "text": "VALID"
+  },
+  "Booth/Counter": {
+   "text": "VALID"
+  },
+  "Booth/Criminal0": {
+   "text": "0"
+  },
+  "Booth/Criminal1": {
+   "text": "1"
+  },
+  "Booth/Criminal2": {
+   "text": "2"
+  },
+  "Booth/Face": {
+   "text": "VALID"
+  },
+  "Booth/Height": {
+   "text": "172cm"
+  },
+  "Booth/Weight": {
+   "text": "87kg"
+  },
+  "Bulletin/Criminal0": {
+   "text": "0"
+  },
+  "Bulletin/Criminal1": {
+   "text": "1"
+  },
+  "Bulletin/Criminal2": {
+   "text": "2"
+  },
+  "Bulletin/NowDate": {
+   "text": "12.21.1982",
+   "date": 2445324.5
+  },
+  "Passport": {
+   "text": ""
+  },
+  "Passport/BirthDate": {
+   "text": "12.21.1939",
+   "date": 2429619.085443
+  },
+  "Passport/Exists": {
+   "text": "YES"
+  },
+  "Passport/ExpirationDate": {
+   "text": "06.11.1983",
+   "date": 2445497.0793531225
+  },
+  "Passport/Face": {
+   "text": "VALID"
+  },
+  "Passport/Gender": {
+   "text": "M"
+  },
+  "Passport/IdNumber": {
+   "text": "MR8ST-XAR9W"
+  },
+  "Passport/IssuingCity": {
+   "text": "Great Rapid"
+  },
+  "Passport/Name": {
+   "text": "Bae, Sooho",
+   "first": "Sooho",
+   "last": "Bae"
+  },
+  "Passport/Visible": {
+   "text": "YES"
+  },
+  "Speech/Duration": {
+   "text": "0.5",
+   "shown": "14 DAYS"
+  },
+  "Speech/Name": {
+   "text": "Sooho Bae",
+   "first": "Sooho",
+   "last": "Bae"
+  },
+  "Speech/Purpose": {
+   "text": "visit",
+   "shown": "VISIT"
+  },
+  "VaccineCert": {
+   "text": ""
+  },
+  "VaccineCert/Exists": {
+   "text": "YES"
+  },
+  "VaccineCert/IdNumber": {
+   "text": "MR8ST-XAR9W"
+  },
+  "VaccineCert/Name": {
+   "text": "SOOHO BAE",
+   "first": "Sooho",
+   "last": "Bae"
+  },
+  "VaccineCert/VaccineDates": {
+   "text": "05.11.81\n05.13.81\n05.15.81"
+  },
+  "VaccineCert/VaccineDrugs": {
+   "text": "POLIO\nTETANUS\nMEASLES"
+  },
+  "VaccineCert/Visible": {
+   "text": "YES"
+  },
+  "Photo/BodyFront": {
+   "text": ""
+  },
+  "Photo/BodyBack": {
+   "text": ""
+  },
+  "Photo/HeadFront": {
+   "text": ""
+  },
+  "Photo/HeadBack": {
+   "text": ""
+  },
+  "Photo/ContrabandBack": {
+   "text": ""
+  },
+  "Photo/ContrabandBackLegL": {
+   "text": ""
+  },
+  "Photo/ContrabandBackLegR": {
+   "text": ""
+  }
+ },
+ "story": {}
+}

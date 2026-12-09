@@ -1,0 +1,199 @@
+{
+ "source": "A recorded entrant with one thing changed by hand: the sex of the face in the booth, which the recorder was not yet reading. The game marked this passport's sex as the error.",
+ "expect": [
+  "CONFISCATE"
+ ],
+ "status": "day",
+ "screen": "DayScreen",
+ "day": {
+  "id": 29,
+  "date": 2445324.5,
+  "endless": false,
+  "rules": [
+   "RuleNeedPassport",
+   "RuleNeedCurrentDocs",
+   "RuleNeedIdCard",
+   "RuleNeedWorkPermit",
+   "RuleNoContraband",
+   "RuleNeedDiplomaticAuth",
+   "RuleNeedAsylumGrant",
+   "RuleNeedVaccineCert",
+   "RuleNeedAccessPermit"
+  ],
+  "travelerIds": [
+   "SECRET_POLICE_FINAL",
+   "GENERIC",
+   "JORJI_PASSPORTS",
+   "GENERIC",
+   "GENERIC",
+   "GENERIC_OBRISTAN",
+   "GENERIC",
+   "KID_KILLER0",
+   "GENERIC",
+   "GENERIC"
+  ],
+  "numMade": 4,
+  "numProcessed": 1,
+  "citations": 2,
+  "detains": 0,
+  "attack": "NONE",
+  "confiscation": "Native"
+ },
+ "traveler": {
+  "first": "Christina",
+  "last": "Promovska",
+  "specId": "GENERIC",
+  "special": "",
+  "nationality": "Arstotzka",
+  "male": true,
+  "criminalIndex": -1,
+  "looksMale": false
+ },
+ "papers": [
+  "IdCard",
+  "Passport",
+  "VaccineCert"
+ ],
+ "transcript": [],
+ "facts": {
+  "Booth/Clock": {
+   "text": "VALID"
+  },
+  "Booth/Counter": {
+   "text": "VALID"
+  },
+  "Booth/Criminal0": {
+   "text": "0"
+  },
+  "Booth/Criminal1": {
+   "text": "1"
+  },
+  "Booth/Criminal2": {
+   "text": "2"
+  },
+  "Booth/Face": {
+   "text": "VALID"
+  },
+  "Booth/Height": {
+   "text": "170cm"
+  },
+  "Booth/Weight": {
+   "text": "63kg"
+  },
+  "Bulletin/Criminal0": {
+   "text": "0"
+  },
+  "Bulletin/Criminal1": {
+   "text": "1"
+  },
+  "Bulletin/Criminal2": {
+   "text": "2"
+  },
+  "Bulletin/NowDate": {
+   "text": "12.21.1982",
+   "date": 2445324.5
+  },
+  "IdCard": {
+   "text": ""
+  },
+  "IdCard/BirthDate": {
+   "text": "07.27.1940",
+   "date": 2429838.2307624
+  },
+  "IdCard/District": {
+   "text": "Octovalis",
+   "shown": "OCTOVALIS  DISTRICT"
+  },
+  "IdCard/Exists": {
+   "text": "YES"
+  },
+  "IdCard/Face": {
+   "text": "VALID"
+  },
+  "IdCard/Height": {
+   "text": "170cm"
+  },
+  "IdCard/Name": {
+   "text": "PROMOVSKA,\nCHRISTINA",
+   "first": "Christina",
+   "last": "Promovska"
+  },
+  "IdCard/Visible": {
+   "text": "YES"
+  },
+  "IdCard/Weight": {
+   "text": "63kg"
+  },
+  "Passport": {
+   "text": ""
+  },
+  "Passport/BirthDate": {
+   "text": "07.27.1940",
+   "date": 2429838.2307624
+  },
+  "Passport/Exists": {
+   "text": "YES"
+  },
+  "Passport/ExpirationDate": {
+   "text": "05.26.1984",
+   "date": 2445846.7164999517
+  },
+  "Passport/Face": {
+   "text": "VALID"
+  },
+  "Passport/Gender": {
+   "text": "M"
+  },
+  "Passport/IdNumber": {
+   "text": "PFLWA-EVWWG"
+  },
+  "Passport/IssuingCity": {
+   "text": "Orvech Vonor"
+  },
+  "Passport/Name": {
+   "text": "Promovska, Christina",
+   "first": "Christina",
+   "last": "Promovska"
+  },
+  "Passport/Visible": {
+   "text": "YES"
+  },
+  "Speech/Duration": {
+   "text": "0",
+   "shown": "FOREVER"
+  },
+  "Speech/Name": {
+   "text": "Christina Promovska",
+   "first": "Christina",
+   "last": "Promovska"
+  },
+  "Speech/Purpose": {
+   "text": "native",
+   "shown": "NATIVE"
+  },
+  "VaccineCert": {
+   "text": ""
+  },
+  "VaccineCert/Exists": {
+   "text": "YES"
+  },
+  "VaccineCert/IdNumber": {
+   "text": "PFLWA-EVWWG"
+  },
+  "VaccineCert/Name": {
+   "text": "CHRISTINA PROMOVSKA",
+   "first": "Christina",
+   "last": "Promovska"
+  },
+  "VaccineCert/VaccineDates": {
+   "text": "01.15.82\n01.17.82\n01.18.82"
+  },
+  "VaccineCert/VaccineDrugs": {
+   "text": "CHOLERA\nPOLIO\nCOWPOX"
+  },
+  "VaccineCert/Visible": {
+   "text": "YES"
+  }
+ },
+ "story": {}
+}

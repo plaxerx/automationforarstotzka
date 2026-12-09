@@ -1,0 +1,206 @@
+{
+ "source": "A recorded entrant with one thing changed by hand: an order added denying entry from Impor.",
+ "expect": [
+  "BAN-NATION"
+ ],
+ "status": "day",
+ "screen": "DayScreen",
+ "day": {
+  "id": 21,
+  "date": 2445316.5,
+  "endless": false,
+  "rules": [
+   "RuleNeedPassport",
+   "RuleNeedCurrentDocs",
+   "RuleNeedIdCard",
+   "RuleNeedEntryPermit",
+   "RuleNeedWorkPermit",
+   "RuleNoContraband",
+   "RuleNeedDiplomaticAuth",
+   "RuleNeedIdSupplement",
+   "RuleNeedAsylumGrant",
+   "RuleNoImpor"
+  ],
+  "travelerIds": [
+   "NON_ASYLUM",
+   "WHISTLEBLOWER",
+   "GENERIC",
+   "RED_STAMP",
+   "GENERIC",
+   "WATCH_GIVER0",
+   "GENERIC",
+   "RUNNER_DISTRACTION"
+  ],
+  "numMade": 1,
+  "numProcessed": 0,
+  "citations": 0,
+  "detains": 0,
+  "attack": "BIKE",
+  "confiscation": ""
+ },
+ "traveler": {
+  "first": "Stefan",
+  "last": "Colov",
+  "specId": "NON_ASYLUM",
+  "special": "",
+  "nationality": "Impor",
+  "male": true,
+  "criminalIndex": -1
+ },
+ "papers": [
+  "EntryPermit",
+  "IdSupplement",
+  "Passport"
+ ],
+ "transcript": [
+  "Speech/Purpose",
+  "Speech/Duration"
+ ],
+ "facts": {
+  "Booth/Clock": {
+   "text": "VALID"
+  },
+  "Booth/Counter": {
+   "text": "VALID"
+  },
+  "Booth/Criminal0": {
+   "text": "0"
+  },
+  "Booth/Criminal1": {
+   "text": "1"
+  },
+  "Booth/Criminal2": {
+   "text": "2"
+  },
+  "Booth/Face": {
+   "text": "VALID"
+  },
+  "Booth/Height": {
+   "text": "165cm"
+  },
+  "Booth/Weight": {
+   "text": "76kg"
+  },
+  "Bulletin/Criminal0": {
+   "text": "0"
+  },
+  "Bulletin/Criminal1": {
+   "text": "1"
+  },
+  "Bulletin/Criminal2": {
+   "text": "2"
+  },
+  "Bulletin/NowDate": {
+   "text": "12.13.1982",
+   "date": 2445316.5
+  },
+  "EntryPermit": {
+   "text": ""
+  },
+  "EntryPermit/Duration": {
+   "text": "0.07",
+   "shown": "2 DAYS"
+  },
+  "EntryPermit/Emblem/MinistryOfAdmission": {
+   "text": "VALID"
+  },
+  "EntryPermit/Exists": {
+   "text": "YES"
+  },
+  "EntryPermit/ExpirationDate": {
+   "text": "12.30.1982",
+   "date": 2445334.4556106348
+  },
+  "EntryPermit/IdNumber": {
+   "text": "5FK7F-VA0SB"
+  },
+  "EntryPermit/Name": {
+   "text": "STEFAN COLOV",
+   "first": "Stefan",
+   "last": "Colov"
+  },
+  "EntryPermit/Purpose": {
+   "text": "transit",
+   "shown": "TRANSIT"
+  },
+  "EntryPermit/Visible": {
+   "text": "YES"
+  },
+  "IdSupplement": {
+   "text": ""
+  },
+  "IdSupplement/Description": {
+   "text": "LIGHT HAIR"
+  },
+  "IdSupplement/Exists": {
+   "text": "YES"
+  },
+  "IdSupplement/ExpirationDate": {
+   "text": "12.19.1982",
+   "date": 2445323.3508139597
+  },
+  "IdSupplement/Height": {
+   "text": "165cm"
+  },
+  "IdSupplement/Thumbprint": {
+   "text": "79612"
+  },
+  "IdSupplement/Visible": {
+   "text": "YES"
+  },
+  "IdSupplement/Weight": {
+   "text": "76kg"
+  },
+  "IdentityRecord/Fingerprints": {
+   "text": "66380"
+  },
+  "Passport": {
+   "text": ""
+  },
+  "Passport/BirthDate": {
+   "text": "02.24.1951",
+   "date": 2433701.7980718
+  },
+  "Passport/Exists": {
+   "text": "YES"
+  },
+  "Passport/ExpirationDate": {
+   "text": "11.18.1983",
+   "date": 2445656.713010544
+  },
+  "Passport/Face": {
+   "text": "VALID"
+  },
+  "Passport/Gender": {
+   "text": "M"
+  },
+  "Passport/IdNumber": {
+   "text": "5FK7F-VA0SB"
+  },
+  "Passport/IssuingCity": {
+   "text": "Tsunkeido"
+  },
+  "Passport/Name": {
+   "text": "Colov, Stefan",
+   "first": "Stefan",
+   "last": "Colov"
+  },
+  "Passport/Visible": {
+   "text": "YES"
+  },
+  "Speech/Duration": {
+   "text": "0.07",
+   "shown": "2 DAYS"
+  },
+  "Speech/Name": {
+   "text": "Stefan Colov",
+   "first": "Stefan",
+   "last": "Colov"
+  },
+  "Speech/Purpose": {
+   "text": "transit",
+   "shown": "TRANSIT"
+  }
+ },
+ "story": {}
+}

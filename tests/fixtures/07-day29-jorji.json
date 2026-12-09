@@ -1,0 +1,210 @@
+{
+ "source": "Recorded from the running game (v1.4.11), then trimmed to the entrant's papers, the booth readings and what was said.",
+ "expect": [],
+ "expectScript": "Jorji: the forger",
+ "status": "day",
+ "screen": "DayScreen",
+ "day": {
+  "id": 29,
+  "date": 2445324.5,
+  "endless": false,
+  "rules": [
+   "RuleNeedPassport",
+   "RuleNeedCurrentDocs",
+   "RuleNeedIdCard",
+   "RuleNeedWorkPermit",
+   "RuleNoContraband",
+   "RuleNeedDiplomaticAuth",
+   "RuleNeedAsylumGrant",
+   "RuleNeedVaccineCert",
+   "RuleNeedAccessPermit"
+  ],
+  "travelerIds": [
+   "SECRET_POLICE_FINAL",
+   "GENERIC",
+   "JORJI_PASSPORTS",
+   "GENERIC",
+   "GENERIC",
+   "GENERIC_OBRISTAN",
+   "GENERIC",
+   "KID_KILLER0",
+   "GENERIC",
+   "GENERIC"
+  ],
+  "numMade": 3,
+  "numProcessed": 1,
+  "citations": 1,
+  "detains": 0,
+  "attack": "NONE",
+  "confiscation": "Native"
+ },
+ "traveler": {
+  "first": "Jorji",
+  "last": "Costava",
+  "specId": "JORJI_PASSPORTS",
+  "special": "",
+  "nationality": "Obristan",
+  "male": true,
+  "criminalIndex": -1
+ },
+ "papers": [
+  "AccessPermit",
+  "Passport",
+  "VaccineCert"
+ ],
+ "transcript": [],
+ "facts": {
+  "AccessPermit": {
+   "text": ""
+  },
+  "AccessPermit/Description": {
+   "text": "MUSTACHE"
+  },
+  "AccessPermit/Duration": {
+   "text": "0.07",
+   "shown": "2 DAYS"
+  },
+  "AccessPermit/Emblem/MinistryOfAdmission": {
+   "text": "VALID"
+  },
+  "AccessPermit/Exists": {
+   "text": "YES"
+  },
+  "AccessPermit/ExpirationDate": {
+   "text": "01.12.1983",
+   "date": 2445347.274927124
+  },
+  "AccessPermit/Height": {
+   "text": "164cm"
+  },
+  "AccessPermit/IdNumber": {
+   "text": "GCD7-FMBAR"
+  },
+  "AccessPermit/Name": {
+   "text": "JORJI COSTAVA",
+   "first": "Jorji",
+   "last": "Costava"
+  },
+  "AccessPermit/Nation": {
+   "text": "OBRISTAN"
+  },
+  "AccessPermit/Purpose": {
+   "text": "transit",
+   "shown": "TRANSIT"
+  },
+  "AccessPermit/Visible": {
+   "text": "YES"
+  },
+  "AccessPermit/Weight": {
+   "text": "62kg"
+  },
+  "Booth/Clock": {
+   "text": "VALID"
+  },
+  "Booth/Counter": {
+   "text": "VALID"
+  },
+  "Booth/Criminal0": {
+   "text": "0"
+  },
+  "Booth/Criminal1": {
+   "text": "1"
+  },
+  "Booth/Criminal2": {
+   "text": "2"
+  },
+  "Booth/Face": {
+   "text": "VALID"
+  },
+  "Booth/Height": {
+   "text": "164cm"
+  },
+  "Booth/Weight": {
+   "text": "62kg"
+  },
+  "Bulletin/Criminal0": {
+   "text": "0"
+  },
+  "Bulletin/Criminal1": {
+   "text": "1"
+  },
+  "Bulletin/Criminal2": {
+   "text": "2"
+  },
+  "Bulletin/NowDate": {
+   "text": "12.21.1982",
+   "date": 2445324.5
+  },
+  "Passport": {
+   "text": ""
+  },
+  "Passport/BirthDate": {
+   "text": "12.21.1933",
+   "date": 2427427.632249
+  },
+  "Passport/Exists": {
+   "text": "YES"
+  },
+  "Passport/ExpirationDate": {
+   "text": "12.20.1983",
+   "date": 2445688.6541782785
+  },
+  "Passport/Face": {
+   "text": "VALID"
+  },
+  "Passport/Gender": {
+   "text": "M"
+  },
+  "Passport/IdNumber": {
+   "text": "GCD7-FMBAR"
+  },
+  "Passport/IssuingCity": {
+   "text": "Skal"
+  },
+  "Passport/Name": {
+   "text": "Costava, Jorji",
+   "first": "Jorji",
+   "last": "Costava"
+  },
+  "Passport/Visible": {
+   "text": "YES"
+  },
+  "Speech/Duration": {
+   "text": "0.07",
+   "shown": "2 DAYS"
+  },
+  "Speech/Name": {
+   "text": "Jorji Costava",
+   "first": "Jorji",
+   "last": "Costava"
+  },
+  "Speech/Purpose": {
+   "text": "transit",
+   "shown": "TRANSIT"
+  },
+  "VaccineCert": {
+   "text": ""
+  },
+  "VaccineCert/Exists": {
+   "text": "YES"
+  },
+  "VaccineCert/IdNumber": {
+   "text": "GCD7-FMBAR"
+  },
+  "VaccineCert/Name": {
+   "text": "JORJI COSTAVA",
+   "first": "Jorji",
+   "last": "Costava"
+  },
+  "VaccineCert/VaccineDates": {
+   "text": "02.01.82\n02.02.82"
+  },
+  "VaccineCert/VaccineDrugs": {
+   "text": "RUBELLA\nPOLIO"
+  },
+  "VaccineCert/Visible": {
+   "text": "YES"
+  }
+ },
+ "story": {}
+}
