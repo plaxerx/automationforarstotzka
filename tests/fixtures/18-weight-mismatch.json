@@ -3,6 +3,7 @@
  "expect": [
   "WEIGHT"
  ],
+ "expectUnsaid": [],
  "status": "day",
  "screen": "DayScreen",
  "day": {

@@ -57,6 +57,11 @@ namespace Inspector
         public string Nation = "";
         /// <summary>True until the entrant has handed something over.</summary>
         public bool Waiting;
+        /// <summary>
+        /// Answers the entrant is still to give ("purpose", "length of stay"). Until they are in
+        /// the transcript the verdict is held: the answer can still disagree with the permit.
+        /// </summary>
+        public List<string> Unsaid = new List<string>();
 
         public int Count(Severity severity)
         {
@@ -295,6 +300,7 @@ namespace Inspector
             Prints(r);
             Orders(s, r);
             ByEye(s, r);
+            Unsaid(s, r);
             foreach (Flag f in r.Flags)
                 if (f.Inspect.Length == 0) f.Inspect = Inspect.For(f);
             return r;
@@ -631,6 +637,26 @@ namespace Inspector
             if ((v.Text ?? "").IndexOf("Arstotzka", StringComparison.OrdinalIgnoreCase) < 0)
                 r.Flags.Add(new Flag(Severity.Deny, "DIPLO-ACCESS", "No diplomatic access to Arstotzka",
                     "Authorized for: " + v.Display.Replace("\n", ", ") + ".", "Deny.", "DiplomaticAuth/AccessNations"));
+        }
+
+        /// <summary>
+        /// The answers still to come. The game sets up what an entrant will say when they step in,
+        /// and prints each answer a moment later; only whether an answer is coming is read here,
+        /// never what it is. Citizens are not asked (purpose "native"), and nobody is asked a
+        /// length of stay they do not have (asylum, citizens: 0). Once the passport is stamped
+        /// the verdict has been given, so nothing is held.
+        /// </summary>
+        private static void Unsaid(Snapshot s, Report r)
+        {
+            foreach (Flag f in r.Flags) if (f.Code == "STAMPED") return;
+            FactVal v;
+            if (s.Facts.TryGetValue("Speech/Purpose", out v) && !String.IsNullOrEmpty(v.Text)
+                && !v.Text.Equals("native", StringComparison.OrdinalIgnoreCase) && !s.Transcript.Contains("Speech/Purpose"))
+                r.Unsaid.Add("purpose");
+            double months;
+            if (s.Facts.TryGetValue("Speech/Duration", out v) && World.DurationMonths(v.Text ?? "", out months) && months > 0
+                && !s.Transcript.Contains("Speech/Duration"))
+                r.Unsaid.Add("length of stay");
         }
 
         private static void Statements(Snapshot s, Report r)

@@ -529,6 +529,16 @@ namespace Inspector
                 sub = "Nothing has been handed over yet.";
                 colour = Theme.Dim; fill = Theme.Raised;
             }
+            else if (rep.Unsaid.Count > 0)
+            {
+                // An answer still to come can disagree with the permit, so no verdict yet.
+                head = "AWAITING ANSWERS";
+                string what = rep.Unsaid.Count == 2 ? "Purpose and length of stay" : rep.Unsaid[0] == "purpose" ? "Purpose" : "Length of stay";
+                sub = what + " not yet stated. No verdict until the entrant answers.";
+                if (problems > 0)
+                    sub += " So far: " + problems.ToString(CultureInfo.InvariantCulture) + (problems == 1 ? " discrepancy." : " discrepancies.");
+                colour = Theme.Dim; fill = Theme.Raised;
+            }
             else if (problems > 0)
             {
                 head = problems.ToString(CultureInfo.InvariantCulture) + (problems == 1 ? " DISCREPANCY" : " DISCREPANCIES");

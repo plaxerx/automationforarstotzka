@@ -208,6 +208,7 @@ namespace Inspector
                     .Append(f.Detail).Append(" | ").Append(String.Join(",", f.Paths.ToArray()))
                     .Append(f.Inspect.Length > 0 ? " | " + f.Inspect : "").Append("\r\n");
             if (r.Flags.Count == 0) sb.Append(r.Waiting ? "(waiting for papers)\r\n" : "(no discrepancy found)\r\n");
+            if (r.Unsaid.Count > 0) sb.Append("(awaiting answers: ").Append(String.Join(", ", r.Unsaid.ToArray())).Append(")\r\n");
             return sb.ToString();
         }
 
@@ -241,6 +242,15 @@ namespace Inspector
                     if (f.Severity == Severity.Detain || f.Severity == Severity.Deny || f.Severity == Severity.Interrogate || f.Severity == Severity.Action) got.Add(f.Code);
                 got.Sort(StringComparer.Ordinal);
                 bool ok = String.Join(",", got.ToArray()) == String.Join(",", expect.ToArray());
+                if (Json.Get(node, "expectUnsaid") != null)
+                {
+                    List<string> unsaid = Json.Strings(node, "expectUnsaid");
+                    if (String.Join(",", unsaid.ToArray()) != String.Join(",", r.Unsaid.ToArray()))
+                    {
+                        ok = false;
+                        got.Add("unsaid=" + String.Join("+", r.Unsaid.ToArray()));
+                    }
+                }
                 string script = Json.Str(node, "expectScript");
                 if (script != null)
                 {

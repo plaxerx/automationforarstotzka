@@ -67,6 +67,8 @@ namespace Inspector
             { "The stamp is yours.", "Make correct decision. Do not disappoint." },
             { "Detain; do not stamp.", "Detain. No stamp. State will do the rest." },
             { " to interrogate", " for interrogation" },
+            { " not yet stated. No verdict until the entrant answers.", " not yet declared. Entrant will speak. Check for lies. No stamp before answer." },
+            { "So far: ", "Recorded so far: " },
             { " grounds to deny", " reasons for denial" },
             { " ground to deny", " reason for denial" },
             { " to detain", " for detention" },

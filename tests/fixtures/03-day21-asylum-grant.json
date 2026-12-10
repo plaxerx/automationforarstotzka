@@ -1,6 +1,7 @@
 {
  "source": "Recorded from the running game (v1.4.11), then trimmed to the entrant's papers, the booth readings and what was said.",
  "expect": [],
+ "expectUnsaid": [],
  "expectScript": "The whistleblower",
  "status": "day",
  "screen": "DayScreen",

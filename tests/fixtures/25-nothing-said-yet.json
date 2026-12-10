@@ -1,6 +1,10 @@
 {
  "source": "A recorded entrant with one thing changed by hand: the purpose he will give, differing from the permit, before the transcript has printed it.",
  "expect": [],
+ "expectUnsaid": [
+  "purpose",
+  "length of stay"
+ ],
  "status": "day",
  "screen": "DayScreen",
  "day": {
