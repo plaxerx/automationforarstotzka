@@ -330,11 +330,12 @@ namespace Inspector
         {
             bool diplomat = r.Purpose == "diplomat";
             bool asylum = r.Purpose == "asylum";
-            bool confiscated = s.Held("SeizureSlip") || s.Held("VisaSlip");
-
-            if (s.HasRule("RuleNeedPassport") && !s.Held("Passport") && !confiscated)
+            // Everyone needs a passport, whatever today's rule list says, and a slip on the desk
+            // does not stand in for one (slips are for denials). A passport you confiscated was
+            // still seen, so it is not reported missing once it is in the drawer.
+            if (!s.Held("Passport"))
             {
-                string detail = s.Held("Pezpert") ? "The paper offered is not a passport of any real country." : "No passport on the desk.";
+                string detail = s.Held("Pezpert") ? "The paper offered is not a passport of any real country." : "Everyone needs a passport. None has been handed over.";
                 Missing(r, "Passport", detail);
             }
             if (r.Nation.Length == 0) return;
