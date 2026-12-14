@@ -1316,10 +1316,10 @@ namespace Inspector
             foreach (Flag f in flags)
             {
                 if (f.Severity == Severity.Cleared) continue;
-                if (f.Severity == Severity.Info) { notes.Add(f.Title); continue; }
+                if (f.Severity == Severity.Info && !f.Loud) { notes.Add(f.Title); continue; }
                 if (shown == 5) { more++; continue; }
                 shown++;
-                Color c = Theme.Of(f.Severity);
+                Color c = f.Loud ? Theme.Amber : Theme.Of(f.Severity);
                 string inspect = Voice.Say(InspectLine(f)), detail = Voice.Say(f.Detail), advice = Voice.Say(f.Advice);
                 float h = 8 + 20 + 32 + Measure(detail, fSmall, textW) + (advice.Length > 0 ? 6 + Measure(advice, fBody, textW) : 0)
                     + (inspect.Length > 0 ? 6 + Measure(inspect, fSmall, textW) : 0) + 10;

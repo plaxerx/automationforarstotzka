@@ -32,6 +32,16 @@ namespace Inspector
         /// <summary>What to click in the game's inspect mode to raise it with the entrant, or "".</summary>
         public string Inspect = "";
 
+        /// <summary>
+        /// A by-eye note that only appears when something really differs (the sex on the
+        /// passport, a photo against the record), so it is shown and flashed like a finding,
+        /// not tucked away with the routine notes.
+        /// </summary>
+        public bool Loud
+        {
+            get { return Severity == Severity.Info && (Code == "SEX" || Code == "FACE"); }
+        }
+
         public Flag(Severity severity, string code, string title, string detail, string advice, params string[] paths)
         {
             Severity = severity;
@@ -513,20 +523,22 @@ namespace Inspector
                         "Interrogate, then fingerprint: a matching record clears it.", doc + "/Face", "Booth/Face"));
             }
 
-            // Unverified against a live case: the one wrong-sex entrant recorded was captured
-            // before the face's own sex was being read.
+            // The face the game draws is made as male or female, and that is what the booth
+            // shows. A passport that says otherwise is a discrepancy to raise with the entrant;
+            // the body scan, if it is on the desk, settles it.
             string sex = Text(r, "Passport/Gender").ToUpperInvariant();
             string seen = s.FaceMale ? "M" : "F";
             if (s.HasFace && (sex == "M" || sex == "F") && sex != seen)
             {
-                // A face can mislead (the game makes some entrants look like the other sex on
-                // purpose), so this is for the player's eyes, and the scan settles it.
+                string looks = s.FaceMale ? "male" : "female";
                 if (s.Held("Photo"))
-                    r.Flags.Add(new Flag(Severity.Info, "SEX", "Sex differs - check the scan", "Passport says " + sex + "; the scan settles it.", "If the scan contradicts the passport, deny.", "Passport/Gender"));
+                    r.Flags.Add(new Flag(Severity.Interrogate, "SEX", "Sex differs - check the scan",
+                        "Passport says " + sex + "; the entrant's face is " + looks + ".",
+                        "Interrogate. If the scan contradicts the passport, deny.", "Passport/Gender"));
                 else
-                    r.Flags.Add(new Flag(Severity.Info, "SEX", "Sex may not match appearance",
-                        "Passport says " + sex + "; the entrant may look " + (s.FaceMale ? "male" : "female") + ".",
-                        "If you agree, interrogate, then search: the scan settles it.", "Passport/Gender", "Booth/Face"));
+                    r.Flags.Add(new Flag(Severity.Interrogate, "SEX", "Sex does not match face",
+                        "Passport says " + sex + "; the entrant's face is " + looks + ".",
+                        "Interrogate, then search: the scan settles it. If it contradicts the passport, deny.", "Passport/Gender", "Booth/Face"));
             }
 
             if (s.CriminalIndex >= 0)
@@ -655,8 +667,11 @@ namespace Inspector
                 && !v.Text.Equals("native", StringComparison.OrdinalIgnoreCase) && !s.Transcript.Contains("Speech/Purpose"))
                 r.Unsaid.Add("purpose");
             double months;
+            // Diplomats are not asked how long they stay; their other papers decide it. That holds
+            // from the moment they say they are one, before the authorization is handed over.
+            bool diplomat = r.Purpose == "diplomat" || Text(r, "Speech/Purpose").ToLowerInvariant().Contains("diplomat");
             if (s.Facts.TryGetValue("Speech/Duration", out v) && World.DurationMonths(v.Text ?? "", out months) && months > 0
-                && !s.Transcript.Contains("Speech/Duration"))
+                && !diplomat && !s.Transcript.Contains("Speech/Duration"))
                 r.Unsaid.Add("length of stay");
         }
 
@@ -718,7 +733,7 @@ namespace Inspector
         }
 
         private static readonly System.Text.RegularExpressions.Regex StayWords = new System.Text.RegularExpressions.Regex(
-            @"\b(\d+|a|an|one|two|three|six|fourteen)\s+(day|days|week|weeks|month|months|year|years)\b|\bforever\b",
+            @"\bhalf\s+(?:an?\s+)?(?<unit>year|month)\b|\b(?<count>\d+|a|an|one|two|three|four|six|eight|twelve|fourteen)\s+(?<unit>day|days|week|weeks|month|months|year|years)(?<half>\s+and\s+a\s+half)?\b|\bforever\b",
             System.Text.RegularExpressions.RegexOptions.IgnoreCase);
 
         /// <summary>The last length of stay said in a line of speech, in months as the permits hold it.</summary>
@@ -729,21 +744,31 @@ namespace Inspector
             foreach (System.Text.RegularExpressions.Match m in StayWords.Matches(text ?? "")) last = m;
             if (last == null) return false;
             if (last.Value.ToLowerInvariant() == "forever") { months = 0; return true; }
-            string count = last.Groups[1].Value.ToLowerInvariant();
+            string count = last.Groups["count"].Value.ToLowerInvariant();
             double n;
+            // "half a year", "a year and a half"
+            if (!last.Groups["count"].Success) count = "half";
             switch (count)
             {
+                case "half": n = 0.5; break;
                 case "a": case "an": case "one": n = 1; break;
                 case "two": n = 2; break;
                 case "three": n = 3; break;
+                case "four": n = 4; break;
                 case "six": n = 6; break;
+                case "eight": n = 8; break;
+                case "twelve": n = 12; break;
                 case "fourteen": n = 14; break;
                 default: n = Double.Parse(count, CultureInfo.InvariantCulture); break;
             }
-            string unit = last.Groups[2].Value.ToLowerInvariant().TrimEnd('s');
-            double days = unit == "day" ? n : unit == "week" ? 7 * n : 0;
+            if (last.Groups["half"].Success) n += 0.5;
+            string unit = last.Groups["unit"].Value.ToLowerInvariant().TrimEnd('s');
+            double days = unit == "day" ? n : 0;
             if (unit == "month") months = n;
             else if (unit == "year") months = 12 * n;
+            // The game counts a month as four weeks: 2 weeks is the permit's 14 days (half a
+            // month), 8 weeks is 2 months, 52 weeks is a year.
+            else if (unit == "week") months = Math.Abs(n - 52) < 0.01 ? 12 : Math.Round(n / 4.0, 2);
             else if (Math.Abs(days - 2) < 0.01) months = 0.07;
             else if (Math.Abs(days - 14) < 0.01) months = 0.5;
             else months = Math.Round(days / 30.0, 2);

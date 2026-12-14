@@ -45,7 +45,8 @@ namespace Inspector
                 s.Zoom = (float)Math.Max(ZoomMin, Math.Min(ZoomMax, Json.Num(saved, "zoom", 1)));
                 s.OverlayChosen = Json.Get(saved, "overlay") is double;
                 s.Overlay = Json.Int(saved, "overlay", 0) != 0;
-                s.Corner = Json.Int(saved, "corner", 0);
+                // One of the four corners, whatever a hand-edited file says.
+                s.Corner = ((Json.Int(saved, "corner", 0) % 4) + 4) % 4;
                 s.Arstotzka = Json.Int(saved, "arstotzka", 0) != 0;
                 if (Json.Get(saved, "x") is double && Json.Get(saved, "y") is double)
                     s.SetWindow(Json.Int(saved, "x", 0), Json.Int(saved, "y", 0));

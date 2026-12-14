@@ -1,7 +1,8 @@
 {
  "source": "A recorded entrant with one thing changed by hand: the sex of the face in the booth, which the recorder was not yet reading. The game marked this passport's sex as the error.",
  "expect": [
-  "CONFISCATE"
+  "CONFISCATE",
+  "SEX"
  ],
  "status": "day",
  "screen": "DayScreen",

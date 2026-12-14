@@ -42,6 +42,8 @@ namespace Inspector
         private View view = new View();
         private float scale = 1f;
 
+        private static readonly uint OwnProcess = (uint)Process.GetCurrentProcess().Id;
+
         private IntPtr game = IntPtr.Zero;
         private uint gameProcess;
         private DateTime lookedForGame = DateTime.MinValue;
@@ -102,7 +104,7 @@ namespace Inspector
             if (!v.S.HasTraveler) return "";
             List<string> parts = new List<string>();
             foreach (Flag f in v.R.Flags)
-                if (f.Severity == Severity.Detain || f.Severity == Severity.Deny || f.Severity == Severity.Interrogate || f.Severity == Severity.Action) parts.Add(f.Code);
+                if (f.Severity == Severity.Detain || f.Severity == Severity.Deny || f.Severity == Severity.Interrogate || f.Severity == Severity.Action || f.Loud) parts.Add(f.Code);
             parts.Sort(StringComparer.Ordinal);
             StoryNote note = Story.For(v.S.SpecId);
             if (note != null) parts.Add("script:" + note.Label);
@@ -113,9 +115,12 @@ namespace Inspector
 
         private void Arrange()
         {
-            Rectangle area = Screen.PrimaryScreen.Bounds;
+            // A replay has no game window: the callout sits in a corner of the screen, clear of
+            // the taskbar, and only while this app is in front.
+            Rectangle area = Screen.PrimaryScreen.WorkingArea;
             bool want = Painter.HasCallout(view);
-            if (want && !replay)
+            if (want && replay) want = InFront();
+            else if (want)
             {
                 FindGame();
                 want = game != IntPtr.Zero && !IsIconic(game) && InFront() && ClientArea(game, out area);
@@ -177,7 +182,8 @@ namespace Inspector
         {
             uint owner;
             GetWindowThreadProcessId(GetForegroundWindow(), out owner);
-            return owner == gameProcess || owner == (uint)Process.GetCurrentProcess().Id;
+            // No window in front reads as process 0: that is neither the game nor this app.
+            return owner != 0 && (owner == gameProcess || owner == OwnProcess);
         }
 
         /// <summary>The size of a window's inside, or an empty size.</summary>
